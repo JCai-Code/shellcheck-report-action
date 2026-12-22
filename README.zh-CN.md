@@ -24,7 +24,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v6
       - name: Run ShellCheck
-        uses: Cai-Code/shellcheck-report-action@v1.0
+        uses: JCai-Code/shellcheck-report-action@v1.0
         with:
           path: "test/**.sh"
           severity: style
